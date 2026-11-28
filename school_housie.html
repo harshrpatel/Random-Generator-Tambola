@@ -1,0 +1,680 @@
+<html>
+    <head>
+        <title>
+             🎒📚 School Housie 📚🎒
+        </title>
+        <link rel='icon' href='pencil.ico' type='image/x-icon'/ >
+        <meta property="og:title" content="Random Sequence Generator - School Housie" />
+        <meta property="og:type" content="webpage" />
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta property="og:locale" content="en_US" />
+    </head>
+    <body>
+        <nav class="navbar navbar-default navbar-fixed-top navbar-inverse" style="background: linear-gradient(180deg, #0D3B66 0%, #082A4D 100%); border: none; border-bottom: 4px solid #FFD700; box-shadow: 0 8px 30px rgba(255, 215, 0, 0.5); min-height: auto; padding: 8px 0;">
+            <div style="position: absolute; top: 0; left: 0; right: 0; height: 100%; background: repeating-linear-gradient(90deg, transparent 0px, transparent 40px, rgba(255, 215, 0, 0.08) 40px, rgba(255, 215, 0, 0.08) 50px); pointer-events: none;"></div>
+          <div class="container">
+            <div style="position: relative;">
+                <h1 style="color:#FFD700; text-shadow: 0 0 10px #FFD700, 0 0 20px rgba(255, 215, 0, 0.5), 3px 3px 6px rgba(0,0,0,0.9); font-weight: 900; letter-spacing: 3px; position: relative; z-index: 1;">🎒 SCHOOL HOUSIE 📚<br><span style="font-size: 0.6em; color: #4FC3F7; text-shadow: 0 0 10px rgba(79, 195, 247, 0.8), 2px 2px 4px rgba(0,0,0,0.8);">✏️ Vindhyas Grade 7 Special ✏️</span></h1>
+            </div>
+          </div>
+        </nav>
+        <div class="container main-container">
+            <div class="bigNumberDisplay well well-lg" style="margin-top: 2rem; background: radial-gradient(ellipse at center, #082A4D 0%, #06182e 100%); border: solid 5px #FFD700; box-shadow: 0 0 30px rgba(255, 215, 0, 0.5), 0 12px 40px rgba(0,0,0,0.8), inset 0 0 50px rgba(0,0,0,0.5); position: relative; overflow: hidden;">
+                <div style="position: absolute; top: -20px; left: -20px; font-size: 120px; opacity: 0.06; transform: rotate(-15deg); color: #FFD700;">📚</div>
+                <div style="position: absolute; bottom: -20px; right: -20px; font-size: 120px; opacity: 0.06; transform: rotate(15deg); color: #4FC3F7;">🎒</div>
+                <div style="position: absolute; top: 10px; left: 10px; width: 15px; height: 15px; border-radius: 50%; background: radial-gradient(circle, #FFD700, transparent); animation: sparkle 2s infinite;"></div>
+                <div style="position: absolute; top: 30px; right: 50px; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle, #4FC3F7, transparent); animation: sparkle 3s infinite 0.5s;"></div>
+                <div style="position: absolute; bottom: 40px; left: 60px; width: 12px; height: 12px; border-radius: 50%; background: radial-gradient(circle, #E8A317, transparent); animation: sparkle 2.5s infinite 1s;"></div>
+                 <h3 style="color:#FFD700; font-weight: bold; text-shadow: 0 0 10px rgba(255, 215, 0, 0.8), 0 0 20px rgba(255, 215, 0, 0.5), 2px 2px 8px rgba(0,0,0,0.9); position: relative; z-index: 1;" id="heading">✏️ Click below to reveal! ✏️</h3>
+                <span class="mirage" id="mirageElement">19</span>
+                <div class="bingoNumberDesc" id="bingoWords" style="position: relative; z-index: 1;"></div>
+            </div>
+            <div class="btn-wrapper">
+                <input id="btnGenerate" type="button" class="btn btn-primary btn-lg reveal-btn" value="🎒 REVEAL NAME 📚"/>
+            </div>
+            <br/>
+            <div class="row">
+                <div class="col-xs-12">
+                    <div class="table-scroll-wrapper">
+                    <table class="table table-striped" id="mainTable">
+                        <tr class="header-row">
+                            <td class="category-header">🎓 Vindhyas Grade 7</td>
+                            <td class="category-header">👩‍🏫 Teachers & Staff</td>
+                            <td class="category-header">🏫 School Places</td>
+                            <td class="category-header">✏️ School Stationery</td>
+                            <td class="category-header">📖 Subjects & Academics</td>
+                            <td class="category-header">🏆 Activities & Events</td>
+                        </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                        <tr> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr>
+                    </table>
+                    </div>
+                </div>
+                <div class="col-xs-12" style="margin-top: 2rem;">
+                    <h2 class="last5-heading">Last 5 items called:</h2>
+                    <div class="list-group last5-list">
+                        <button id ="lastCall0" type="button" class="list-group-item"></button>
+                        <button id ="lastCall1" type="button" class="list-group-item"></button>
+                        <button id ="lastCall2" type="button" class="list-group-item"></button>
+                        <button id ="lastCall3" type="button" class="list-group-item"></button>
+                        <button id ="lastCall4" type="button" class="list-group-item"></button>
+                    </div>
+                </div>
+            <div class="btn-wrapper">
+                <input id="btnReset" type="button" class="btn btn-primary btn-lg reset-btn" value="RESET BOARD"/>
+                </div>
+            </div>
+            <br/>
+        </div>
+        <div>
+        <footer>
+        <p>Developed by: Harsh & Aayushi | ✏️ School Special ✏️</p>
+        </footer>
+        </div>
+        <style type="text/css">
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                padding-top: 70px;
+                background:
+                    radial-gradient(circle at 20% 50%, rgba(13, 59, 102, 0.3) 0%, transparent 50%),
+                    radial-gradient(circle at 80% 50%, rgba(255, 215, 0, 0.12) 0%, transparent 50%),
+                    radial-gradient(circle at 50% 80%, rgba(232, 163, 23, 0.1) 0%, transparent 40%),
+                    radial-gradient(ellipse at center, #06182e 0%, #0b2545 40%, #030d1a 70%, #000000 100%);
+                background-attachment: fixed;
+            }
+            .main-container {
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+            .highlight{
+                border: solid 6px #FFD700 !important;
+                border-top: solid 6px #FFD700 !important;
+                color: #082A4D !important;
+                animation: school-pulse 1.5s infinite;
+                position: relative;
+            }
+            .highlight::before {
+                content: '✏️';
+                position: absolute;
+                top: 5px;
+                right: 5px;
+                font-size: 1.5em;
+                filter: drop-shadow(0 0 5px #4FC3F7);
+                animation: spin 3s linear infinite;
+            }
+            @keyframes school-pulse {
+                0%, 100% {
+                    box-shadow: 0 0 30px rgba(255, 215, 0, 0.9), 0 0 50px rgba(255, 215, 0, 0.6);
+                    transform: scale(1);
+                }
+                50% {
+                    box-shadow: 0 0 50px rgba(255, 215, 0, 1), 0 0 80px rgba(255, 215, 0, 0.8);
+                    transform: scale(1.05);
+                }
+            }
+            @keyframes spin {
+                from { transform: rotate(0deg); }
+                to { transform: rotate(360deg); }
+            }
+            @keyframes sparkle {
+                0%, 100% { opacity: 0; transform: scale(0); }
+                50% { opacity: 1; transform: scale(1); }
+            }
+            .bingoNumberDesc{
+                font-size:0.3em;
+                vertical-align: text-top;
+                color: #FFD700;
+                font-weight: 800;
+                text-shadow: 0 0 15px rgba(255, 215, 0, 0.8), 0 0 30px rgba(255, 215, 0, 0.5), 2px 2px 6px rgba(0,0,0,0.9);
+                padding: 0 10px;
+                word-wrap: break-word;
+                overflow-wrap: break-word;
+            }
+            button.list-group-item:hover {
+              background: radial-gradient(ellipse at center, #082A4D 0%, #06182e 100%) !important;
+              transform: scale(1.05);
+              transition: all 0.3s ease;
+              box-shadow: 0 0 20px rgba(255, 215, 0, 0.5), 0 8px 16px rgba(0,0,0,0.6);
+              border-color: #FFD700 !important;
+            }
+            div {
+                text-align: center;
+            }
+            .bigNumberDisplay {
+                font-size: 8em;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .btn-wrapper {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+                padding: 0 15px;
+            }
+            .reveal-btn {
+                background: linear-gradient(180deg, #FFD700 0%, #E8A317 50%, #C8860B 100%);
+                color: #082A4D;
+                font-weight: 900;
+                border: 3px solid #FFD700;
+                box-shadow: 0 0 20px rgba(255, 215, 0, 0.6), 0 8px 16px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.3);
+                text-shadow: 1px 1px 2px rgba(255,255,255,0.3);
+                font-size: 1.2em;
+                padding: 15px 40px;
+                border-radius: 10px;
+                display: block;
+                margin: 0 auto;
+            }
+            .reset-btn {
+                background-color: #0D3B66;
+                color: #FFD700;
+                margin-top: 2rem;
+                font-weight: 700;
+                border: 2px solid #FFD700;
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .category-header {
+                background: linear-gradient(135deg, #0D3B66 0%, #082A4D 100%) !important;
+                color: #FFD700 !important;
+                font-weight: 900 !important;
+                font-size: 1.2em !important;
+                text-shadow: 2px 2px 4px rgba(0,0,0,0.8) !important;
+                padding: 15px !important;
+                border: 2px solid #FFD700 !important;
+            }
+            .last5-heading {
+                text-align: center;
+                color: #FFD700;
+                text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+            }
+            .last5-list {
+                max-width: 40rem;
+                margin: 0 auto;
+                padding: 0 10px;
+            }
+            .list-group-item {
+                background: linear-gradient(135deg, #0b2545 0%, #06182e 100%);
+                color: #FFD700 !important;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.5), inset 0 0 20px rgba(0,0,0,0.3);
+                font-size: 1.5em;
+                padding: 12px 15px;
+                min-height: 3rem;
+                border: 1px solid #FFD700;
+                font-weight: 600;
+                word-wrap: break-word;
+                overflow-wrap: break-word;
+                text-align: center;
+            }
+            .table-scroll-wrapper {
+                width: 100%;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+            table {
+                margin-left: auto;
+                margin-right: auto;
+                width: 100%;
+            }
+            table, tr, td {
+                border-collapse: collapse;
+                border: solid 1px #999;
+            }
+            td {
+                min-width: 100px;
+                height: 3em;
+                font-size: 1.1em;
+                padding: 10px !important;
+                vertical-align: middle !important;
+                text-align: center;
+                background: radial-gradient(ellipse at center, #0b2545 0%, #030d1a 100%);
+                color: #fff;
+                font-weight: 600;
+                border: 1px solid #1d4a7a !important;
+                text-shadow: 0 0 5px rgba(0, 0, 0, 0.8), 1px 1px 2px rgba(0,0,0,0.8);
+                box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+            }
+            td.selected {
+                color: #082A4D;
+                font-weight: 900;
+                background: radial-gradient(ellipse at center, #FFD700 0%, #E8A317 50%, #C8860B 100%);
+                box-shadow:
+                    inset 0 1px 0 rgba(255,255,255,0.3),
+                    inset 0 -1px 0 rgba(0,0,0,0.3),
+                    0 0 30px rgba(255, 215, 0, 0.9),
+                    0 0 50px rgba(255, 215, 0, 0.6),
+                    inset 0 0 20px rgba(255, 215, 0, 0.3);
+                border: 2px solid #FFD700 !important;
+                animation: school-glow 2s infinite;
+                text-shadow: 0 1px 2px rgba(255,255,255,0.5), 0 -1px 2px rgba(0,0,0,0.3);
+            }
+            @keyframes school-glow {
+                0%, 100% {
+                    box-shadow:
+                        inset 0 1px 0 rgba(255,255,255,0.3),
+                        0 0 30px rgba(255, 215, 0, 0.9),
+                        0 0 50px rgba(255, 215, 0, 0.6),
+                        inset 0 0 20px rgba(255, 215, 0, 0.3);
+                }
+                50% {
+                    box-shadow:
+                        inset 0 1px 0 rgba(255,255,255,0.5),
+                        0 0 40px rgba(255, 215, 0, 1),
+                        0 0 70px rgba(255, 215, 0, 0.8),
+                        inset 0 0 30px rgba(255, 215, 0, 0.4);
+                }
+            }
+            footer {
+                text-align: center;
+                padding: 2rem;
+                color: #FFD700;
+                font-weight: 600;
+            }
+            /* Mobile - small phones */
+            @media (max-width: 480px) {
+                body {
+                    padding-top: 100px;
+                }
+                .main-container {
+                    padding-left: 4px;
+                    padding-right: 4px;
+                }
+                .navbar h1 {
+                    font-size: 1.2em !important;
+                    letter-spacing: 1px !important;
+                    margin: 5px 0 !important;
+                    text-align: center;
+                }
+                .navbar h1 span {
+                    font-size: 0.55em !important;
+                }
+                .bigNumberDisplay {
+                    font-size: 3em !important;
+                    padding: 15px 10px !important;
+                    margin-left: 0 !important;
+                    margin-right: 0 !important;
+                }
+                .bigNumberDisplay h3 {
+                    font-size: 0.45em !important;
+                }
+                .bingoNumberDesc {
+                    font-size: 0.35em !important;
+                    padding: 0 5px;
+                }
+                .reveal-btn {
+                    font-size: 1em !important;
+                    padding: 12px 20px !important;
+                    width: 90% !important;
+                    max-width: 300px;
+                }
+                .reset-btn {
+                    font-size: 1em !important;
+                    padding: 10px 20px !important;
+                    width: 70% !important;
+                    max-width: 250px;
+                }
+                .table-scroll-wrapper {
+                    overflow-x: hidden;
+                }
+                table {
+                    width: 100% !important;
+                    table-layout: fixed;
+                }
+                td {
+                    min-width: 0 !important;
+                    width: 16.66% !important;
+                    font-size: 0.55em !important;
+                    padding: 4px 2px !important;
+                    height: auto !important;
+                    word-wrap: break-word;
+                    overflow-wrap: break-word;
+                    hyphens: auto;
+                }
+                .category-header {
+                    font-size: 0.5em !important;
+                    padding: 6px 2px !important;
+                    min-width: 0 !important;
+                    line-height: 1.2 !important;
+                }
+                .last5-heading {
+                    font-size: 1.2em !important;
+                }
+                .last5-list {
+                    padding: 0 5px;
+                }
+                .list-group-item {
+                    font-size: 0.85em !important;
+                    padding: 10px 8px !important;
+                    min-height: auto !important;
+                }
+                .col-xs-12 {
+                    padding-left: 4px;
+                    padding-right: 4px;
+                }
+            }
+            /* Tablets */
+            @media (min-width: 481px) and (max-width: 768px) {
+                body {
+                    padding-top: 90px;
+                }
+                .navbar h1 {
+                    font-size: 1.5em !important;
+                    text-align: center;
+                }
+                .bigNumberDisplay {
+                    font-size: 4.5em !important;
+                    padding: 20px 15px !important;
+                }
+                .bigNumberDisplay h3 {
+                    font-size: 0.4em !important;
+                }
+                table {
+                    width: 100% !important;
+                    table-layout: fixed;
+                }
+                td {
+                    min-width: 0 !important;
+                    font-size: 0.75em !important;
+                    padding: 5px 3px !important;
+                    word-wrap: break-word;
+                    overflow-wrap: break-word;
+                }
+                .category-header {
+                    font-size: 0.7em !important;
+                    padding: 8px 3px !important;
+                    min-width: 0 !important;
+                }
+                .list-group-item {
+                    font-size: 1.1em !important;
+                    padding: 12px !important;
+                    min-height: auto !important;
+                }
+                .reveal-btn {
+                    width: 70% !important;
+                    max-width: 350px;
+                }
+                .reset-btn {
+                    width: 50% !important;
+                    max-width: 250px;
+                }
+            }
+            /* Small desktops */
+            @media (min-width: 769px) and (max-width: 999px) {
+                .bigNumberDisplay {
+                    font-size: 5em !important;
+                }
+                td {
+                    min-width: 90px !important;
+                    font-size: 0.95em !important;
+                }
+            }
+            /* Large desktops */
+            @media (min-width: 1000px){
+                .container {
+                    width: 1400px !important;
+                }
+            }
+        </style>
+        <script
+          src="https://code.jquery.com/jquery-3.2.1.min.js"
+          integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="
+          crossorigin="anonymous"></script>
+        <script type="text/javascript">
+        // School Housie data organized by categories
+        var categories = {
+            "Vindhyas Grade 7": [
+                "Krishiv", "Saumik", "Agastya", "Kahaan", "Shriyaan",
+                "Maanit", "Maurya", "Shlok", "Reyansh", "Hrehaan",
+                "Yashvi", "Ananya", "Anayshaa", "Mishika", "Preyansh"
+            ],
+            "Teachers & Staff": [
+                "Sonal Ma'am", "Subira Ma'am", "Rachita Ma'am", "Annie Ma'am", "Radhika Ma'am",
+                "Kumkum Ma'am", "Shruti Ma'am", "Sarika Ma'am", "Rashi Ma'am", "Sandhya Ma'am",
+                "Baljeet Ma'am", "Esha Ma'am", "Dipti Ma'am", "Shraddha Ma'am", "Sheena Ma'am"
+            ],
+            "School Places": [
+                "Classroom", "Library", "Playground", "Canteen", "Auditorium",
+                "Laboratory", "Computer Lab", "Corridor", "Principal's Office", "Staff Room",
+                "Assembly Ground", "School Gate", "Art Room", "Music Room", "Sports Room"
+            ],
+            "School Stationery": [
+                "Compass Box", "Pens", "Markers", "Crayons", "Scissors",
+                "Glue Sticks", "Stapler", "Sticky Notes", "Geometry Box", "Ruler",
+                "Compass", "Eraser", "Pencils", "Sharpener", "Diary"
+            ],
+            "Subjects & Academics": [
+                "Mathematics", "Science", "English", "Hindi", "History",
+                "Geography", "Biology", "Chemistry", "Physics", "Computer",
+                "Grammar", "Spelling", "Art", "Music", "Physical Education"
+            ],
+            "Activities & Events": [
+                "Assembly", "Homework", "Timetable", "Attendance", "Examination",
+                "Report Card", "Annual Day", "Sports Day", "School Picnic", "Debate",
+                "Quiz", "Science Fair", "Dance", "Drama", "Prize Distribution"
+            ]
+        };
+
+        // Create a flat array with category info for each item
+        var allItems = [];
+        var itemIndex = 0;
+        for (var categoryName in categories) {
+            var categoryItems = categories[categoryName];
+            for (var i = 0; i < categoryItems.length; i++) {
+                allItems.push({
+                    id: itemIndex,
+                    name: categoryItems[i],
+                    category: categoryName,
+                    categoryIndex: Object.keys(categories).indexOf(categoryName)
+                });
+                itemIndex++;
+            }
+        }
+
+        var last5call = [];
+        (function($){
+            $.fn.extend({
+                numAnim: function(options) {
+                    if ( ! this.length)
+                        return false;
+
+                    this.defaults = {
+                        endAt: 2560,
+                        numClass: 'autogen-num',
+                        duration: 1,
+                        interval: 60
+                    };
+                    var settings = $.extend({}, this.defaults, options);
+
+                    var $num = $('<span/>', {
+                        'class': settings.numClass
+                    });
+
+                    return this.each(function() {
+                        var $this = $(this);
+
+                        var frag = document.createDocumentFragment(),
+                            numLen = settings.endAt.toString().length;
+                        for (x = 0; x < numLen; x++) {
+                            var rand_num = Math.floor( Math.random() * 10 );
+                            frag.appendChild( $num.clone().text(rand_num)[0] )
+                        }
+                        $this.empty().append(frag);
+
+                        var get_next_num = function(num) {
+                            ++num;
+                            if (num > 9) return 0;
+                            return num;
+                        };
+
+                        $this.find('.' + settings.numClass).each(function() {
+                            var $num = $(this),
+                                num = parseInt( $num.text() );
+
+                            var interval = setInterval( function() {
+                                num = get_next_num(num);
+                                $num.text(num);
+                            }, settings.interval);
+
+                            setTimeout( function() {
+                                clearInterval(interval);
+                            }, settings.duration * 300 - settings.interval);
+                        });
+
+                        setTimeout( function() {
+                            $this.text( settings.endAt.toString() );
+                            $("#mirageElement").css("display","none");
+                            $('#numCounter').css("display","");
+
+                        }, settings.duration * 300);
+                    });
+                }
+            });
+        })(jQuery);
+
+            $(function() {
+            var nostalgia = {
+                selectedItems: [],
+                generateRandom: function() {
+                    var min = 0;
+                    var max = allItems.length - 1;
+                    var random = Math.floor(Math.random() * (max - min + 1)) + min;
+                    return random;
+                },
+                generateNextRandom: function() {
+                    if (window.localStorage.getItem('selected_school_items')){
+                         var getStorage = window.localStorage.getItem('selected_school_items').split(',');
+                         nostalgia.selectedItems = getStorage.map(Number);
+                    }
+                    if (nostalgia.selectedItems.length >= allItems.length) {
+                        alert("All items Exhausted!");
+                        return -1;
+                    }
+                    var random = nostalgia.generateRandom();
+                    while ($.inArray(random, nostalgia.selectedItems) > -1) {
+                        random = nostalgia.generateRandom();
+                    }
+                    nostalgia.selectedItems.push(random);
+                    window.localStorage.setItem('selected_school_items', nostalgia.selectedItems);
+                    return random;
+                }
+            };
+
+            $("#mirageElement").css("display","none");
+
+            // Populate the single table with all items (6 columns x 15 rows)
+            var categoryNames = Object.keys(categories);
+
+            // Loop through rows (15 items per category)
+            for (var row = 0; row < 15; row++) {
+                for (var col = 0; col < 6; col++) {
+                    var categoryName = categoryNames[col];
+                    var categoryItems = categories[categoryName];
+
+                    if (row < categoryItems.length) {
+                        var itemName = categoryItems[row];
+                        var itemId = allItems.findIndex(item =>
+                            item.name === itemName && item.category === categoryName
+                        );
+
+                        // row+1 because first row is headers
+                        var cell = $('#mainTable tr').eq(row + 1).find('td').eq(col);
+                        cell.addClass("cell" + itemId).text(itemName);
+                    }
+                }
+            }
+
+            // Restore selected items from localStorage
+            if (window.localStorage.getItem('selected_school_items')){
+                var selectedArray = window.localStorage.getItem('selected_school_items').split(',');
+                for (var i = 0; i < selectedArray.length; i++) {
+                    $('td.cell' + selectedArray[i]).addClass('selected');
+                }
+            }
+
+            var random = 0;
+            var animDuration = 1;
+
+            $('#btnReset').click(function() {
+                var r = confirm("Are you sure you want to reload the board?");
+                if (r == true) {
+                    if (window.localStorage.getItem('selected_school_items')){
+                        window.localStorage.removeItem('selected_school_items');
+                        location.reload();
+                    }
+                }
+            });
+
+            $('#btnGenerate').click(function() {
+                $("#bingoWords").text("");
+                var elems = document.querySelectorAll(".highlight");
+                [].forEach.call(elems, function(el) {
+                    el.classList.remove("highlight");
+                });
+
+                random = nostalgia.generateNextRandom();
+                if (random === -1) return;
+
+                var selectedItem = allItems[random];
+
+                if(last5call.length == 5){
+                    last5call.pop();
+                    last5call.unshift(selectedItem.category + ": " + selectedItem.name);
+                } else{
+                    last5call.unshift(selectedItem.category + ": " + selectedItem.name);
+                }
+
+                for (var i = 0; i <= last5call.length; i++) {
+                    if (last5call[i]){
+                        document.getElementById("lastCall" + i).textContent = (i+1) + ') ' + last5call[i];
+                    }
+                }
+
+                $("#numCounter").css("display","none");
+                $("#mirageElement").css("display","");
+                $("#heading").text("✏️ Class is in session! ✏️");
+
+                $("#mirageElement").numAnim({
+                    endAt: allItems.length,
+                    duration: animDuration
+                });
+
+                setTimeout(function(){
+                    $('td.cell' + random).addClass('selected highlight');
+                    $("#heading").text("");
+                    $("#bingoWords").text(selectedItem.category + ": " + selectedItem.name);
+
+                }, animDuration*300);
+
+            });
+
+            window.onbeforeunload = function(e) {
+                e = e || window.event;
+                var returnString = 'Are you sure?';
+                if (e) {
+                    e.returnValue = returnString;
+                }
+                return returnString;
+            };
+        });
+        </script>
+    </body>
+</html>
